@@ -6,4 +6,5 @@ Earth Lab: Neon Science Summit 2019
 * [Day 1: Tuesday](https://github.com/earthlab/neon-science-summit/wiki/02.-Tuesday-Agenda:-October-15th-(9-am---5-pm)) 
 * [Day 2](https://github.com/earthlab/neon-science-summit/wiki/03.-Wednesday-Agenda:-October-16th-(9-am---5-pm)) 
 * [Day 3](https://github.com/earthlab/neon-science-summit/wiki/04.-Thursday-October-17th-(9-am--4-pm)) 
+## Resources
 * [Important Links](https://github.com/earthlab/neon-science-summit/wiki/Important-Zoom-and-Google-Links) 
