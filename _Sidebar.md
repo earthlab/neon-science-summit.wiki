@@ -1,4 +1,4 @@
-Earth Lab: Neon Science Summit 2019
+### Earth Lab: Neon Science Summit 2019
 
 
 [Home](https://github.com/earthlab/neon-science-summit/wiki) 
