@@ -1,0 +1,13 @@
+Here is the main zoom link for plenaries:
+https://cuboulder.zoom.us/j/407347138
+ 
+Here are the breakout zoom links for different rooms: 
+* N149 - https://cuboulder.zoom.us/j/859076909
+* N224 - https://cuboulder.zoom.us/j/294427035
+* S124 - https://cuboulder.zoom.us/j/404572450
+* S149 - https://cuboulder.zoom.us/j/514352227
+* S225 - https://cuboulder.zoom.us/j/110498438
+* S372 - https://cuboulder.zoom.us/j/704615075
+
+Earth Lab lounge:
+* https://cuboulder.zoom.us/j/796093446
