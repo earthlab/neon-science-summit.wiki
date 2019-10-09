@@ -12,4 +12,4 @@ Kate Thibault, NEON Science Lead
 ## 10:45 - 11:45     Sustaining a NEON User Community (C120) 
 
 
-## 11:30 - 12:00     Synthesis and Wrap-up (C120)
+## 11:45 - 12:00     Synthesis and Wrap-up (C120)
