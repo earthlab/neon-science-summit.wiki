@@ -11,7 +11,7 @@ Here are the breakout zoom links for different rooms:
 * Earth Lab lounge (S348) - https://cuboulder.zoom.us/j/796093446
 
 
-Sign up for lightning talks here: 
+Sign up for lightning talks: 
 https://docs.google.com/spreadsheets/d/1CuByp-WpiW3ol5BlZ5WaR3dTwfsvPkgJ6co4j-0J_ww/edit?usp=sharing
 
 Guidance for working group leaders and participants: 
