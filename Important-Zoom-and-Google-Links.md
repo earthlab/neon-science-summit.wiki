@@ -8,7 +8,7 @@ Here are the breakout zoom links for different rooms:
 * S149 - https://cuboulder.zoom.us/j/514352227
 * S225 - https://cuboulder.zoom.us/j/110498438
 * S372 - https://cuboulder.zoom.us/j/704615075
-* Earth Lab lounge - https://cuboulder.zoom.us/j/796093446
+* Earth Lab lounge (S348) - https://cuboulder.zoom.us/j/796093446
 
 
 Sign up for lightning talks here: 
