@@ -1,6 +1,6 @@
 
 
-## ![Earth Lab Logo](https://www.earthdatascience.org/images/earth-lab-logo.png) Welcome to the Neon Science Summit wiki!
+## ![Earth Lab Logo](https://www.earthdatascience.org/images/earth-lab-logo.png) Welcome to the NEON Science Summit wiki!
 
 Important links are below. Check back here frequently for updates!
 
