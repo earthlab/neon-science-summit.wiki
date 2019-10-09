@@ -1,5 +1,3 @@
-Here is the agenda page. let's see if gitter updates!
-
 # Tuesday, October 15th (9 am - 5 pm)
 
 ## 9:00 - 9:15     Welcome and Introductions (C120)
