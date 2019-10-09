@@ -3,12 +3,12 @@
 
 ## 9:15 - 9:45     Plenary (C120)
 
-What are the key Grand Challenges that the NEON community is going to 
+* What are the key Grand Challenges that the NEON community is going to 
 tackle first? What does NEON science & education look like in 10 years?
  
-Dana Chadwick, NSF EAR Postdoc, Stanford University and Lawrence Berkeley National Lab : “Landscape-Scale Biogeochemistry with the NEON AOP: Ground Truthing, Collaboration, and Accessibility”
+* Dana Chadwick, NSF EAR Postdoc, Stanford University and Lawrence Berkeley National Lab : “Landscape-Scale Biogeochemistry with the NEON AOP: Ground Truthing, Collaboration, and Accessibility”
 
-Phoebe Zarnetske, Assistant Professor, Michigan State University: “Advancing 
+* Phoebe Zarnetske, Assistant Professor, Michigan State University: “Advancing 
 biodiversity science and education with NEON’s organismal data”
 
 ## 9:45 - 10:15      Break-out Session Pitches (C120)
