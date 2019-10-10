@@ -14,4 +14,4 @@ Hive mind on new insights and future paper titles
 
 ### 11:45 - 12:00     Synthesis and Wrap-up (C120)*
 
-### *indicates sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
+### *sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
