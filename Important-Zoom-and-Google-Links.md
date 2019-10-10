@@ -1,4 +1,4 @@
-Here is the main zoom link for plenaries:
+Here is the main zoom link (Plenaries will be live-streamed here):
 https://cuboulder.zoom.us/j/407347138
  
 Here are the breakout zoom links for different rooms: 
