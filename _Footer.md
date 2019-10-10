@@ -1,1 +1,0 @@
-#*indicates sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
