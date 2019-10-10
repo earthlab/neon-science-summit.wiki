@@ -1,6 +1,6 @@
 # Tuesday, October 15th (9 am - 5 pm)
 
-*indicates sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
+# *indicates sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
 
 ## 9:00 - 9:15     Welcome and Introductions (C120)*
 
