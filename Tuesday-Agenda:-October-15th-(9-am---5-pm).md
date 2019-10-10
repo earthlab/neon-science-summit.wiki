@@ -8,7 +8,7 @@
 
 
 ## 9:15 - 9:45  Plenary (C120)
-* What are the key Grand Challenges that the NEON community is going to 
+What are the key Grand Challenges that the NEON community is going to 
 tackle first? What does NEON science & education look like in 10 years? 
 * Sergio Marconi, PhD Student at the University of Florida: “Big not just data: NEON as the trans-disciplinary, open community to unlock ecology across space, taxa, and time.”
 * Leah Wasser, Director of Earth Lab’s Education Initiative: “Teaching 21st Century Earth 
