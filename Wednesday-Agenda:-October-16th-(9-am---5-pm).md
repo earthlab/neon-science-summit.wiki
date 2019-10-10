@@ -3,7 +3,7 @@
 
 ## 9:15 - 9:45     Plenary (C120)
 
-* What are the key Grand Challenges that the NEON community is going to 
+What are the key Grand Challenges that the NEON community is going to 
 tackle first? What does NEON science & education look like in 10 years?
  
 * Dana Chadwick, NSF EAR Postdoc, Stanford University and Lawrence Berkeley National Lab : “Landscape-Scale Biogeochemistry with the NEON AOP: Ground Truthing, Collaboration, and Accessibility”
