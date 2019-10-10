@@ -31,3 +31,5 @@ Break and prep for afternoon activities
 
 ## 3:00 - 5:00   Afternoon activities (various locations)
 Options: Tour of NEON, hike, or brewery 
+
+### *indicates sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
