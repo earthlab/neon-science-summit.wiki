@@ -7,4 +7,4 @@ NEON, or the National Ecological Observatory Network, constitutes 81 field sites
 The key objective of the Summit is to do cool science with NEON data. The Summit will be conducted based on “the rule of two feet,” everyone should feel that they are contributing or learning in the working groups, and feel comfortable moving on to another group if needed. The activities of each working group will vary, but could include brainstorming, coding, analysis, synthesis, or writing a paper or proposal—representing different stages of idea development. NEON Science Summit attendees will form groups around topics of interest, stay engaged throughout the Summit, and think about how to continue collaborative efforts after the Summit. 
 
 
-Use the links on the right side to navigate to the agenda!
+**Use the links on the right side to navigate to the agenda!**
