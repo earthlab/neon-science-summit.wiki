@@ -1,14 +1,14 @@
 # Tuesday, October 15th (9 am - 5 pm)
 
 
-## 9:00 - 9:15     Welcome and Introductions (C120)*
+### 9:00 - 9:15     Welcome and Introductions (C120)*
 
 * Waleed Abdalati, Director of CIRES at CU Boulder
 * Jennifer Balch, Director of Earth Lab 
 
 
 
-## 9:15 - 9:45  Plenary (C120)*
+### 9:15 - 9:45  Plenary (C120)*
 What are the key Grand Challenges that the NEON community is going to 
 tackle first? What does NEON science & education look like in 10 years? 
 * Sergio Marconi, PhD Student at the University of Florida: “Big not just data: NEON as the trans-disciplinary, open community to unlock ecology across space, taxa, and time.”
@@ -44,4 +44,4 @@ Impromptu 3-minute lightning talks: Introduce yourself, your science, or why you
 NEON data? SIGN UP HERE: <https://docs.google.com/spreadsheets/d/1CuByp-WpiW3ol5BlZ5WaR3dTwfsvPkgJ6co4j-0J_ww/edit?usp=sharing>
 
 
-# *indicates sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
+### *indicates sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
