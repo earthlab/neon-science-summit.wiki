@@ -1,6 +1,5 @@
 # Tuesday, October 15th (9 am - 5 pm)
 
-# *indicates sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
 
 ## 9:00 - 9:15     Welcome and Introductions (C120)*
 
@@ -44,3 +43,5 @@ Break and return to main room
 Impromptu 3-minute lightning talks: Introduce yourself, your science, or why you love 
 NEON data? SIGN UP HERE: <https://docs.google.com/spreadsheets/d/1CuByp-WpiW3ol5BlZ5WaR3dTwfsvPkgJ6co4j-0J_ww/edit?usp=sharing>
 
+
+# *indicates sessions that will be live-streamed (https://cuboulder.zoom.us/j/407347138)
