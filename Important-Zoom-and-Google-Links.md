@@ -14,6 +14,9 @@ Here are the breakout zoom links for different rooms:
 Sign up for lightning talks: 
 https://docs.google.com/spreadsheets/d/1CuByp-WpiW3ol5BlZ5WaR3dTwfsvPkgJ6co4j-0J_ww/edit?usp=sharing
 
+Break-out working group ideas:
+https://docs.google.com/spreadsheets/d/1_BetxWHvLKY3_UQ233UAp6MHQbZt56t-IgdnvtqoBrU/edit?usp=sharing
+
 Guidance for working group leaders and participants: 
 https://docs.google.com/document/d/1GriFmG9M8eIy9vVzSHzsqP8tPjGZ85326tKtOvWW_vI/edit?usp=sharing
 
