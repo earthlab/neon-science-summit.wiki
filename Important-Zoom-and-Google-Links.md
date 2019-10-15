@@ -26,3 +26,6 @@ We will use Poll Everywhere for polls during the Summit: https://www.polleverywh
 
 We will follow this code of conduct for the Summit: 
 https://qubeshub.org/community/groups/edsin/code_of_conduct
+
+NSF funding opportunities:
+https://drive.google.com/file/d/1kB1yffgGvXrRHA_s5T3MwGt5KCJmAah9/view?usp=sharing
