@@ -1,14 +1,14 @@
 # Tuesday, October 15th (9 am - 5 pm)
 
 
-### 9:00 - 9:15     Welcome and Introductions (C120)*
+### 9:00 - 9:45     Welcome and Introductions (C120)*
 
 * Waleed Abdalati, Director of CIRES at CU Boulder
 * Jennifer Balch, Director of Earth Lab 
 
 
 
-### 9:15 - 9:45  Plenary (C120)*
+### 9:45 - 10:15  Plenary (C120)*
 What are the key Grand Challenges that the NEON community is going to 
 tackle first? What does NEON science & education look like in 10 years? 
 * Sergio Marconi, PhD Student at the University of Florida: “Big not just data: NEON as the trans-disciplinary, open community to unlock ecology across space, taxa, and time.”
@@ -16,21 +16,21 @@ tackle first? What does NEON science & education look like in 10 years?
 Data Science Skills: Confronting the Challenges of Working With Large Observatory 
 Data”
 
-### 9:45 - 10:45 Break-out Session Pitches (C120)*     
+### 10:15 - 11:15 Break-out Session Pitches (C120)*     
 2-minute Pitches or Impromptu Ideas for Breakout Sessions 
 
-### 10:45 - 11:15 Choose Break-out Sessions and Break (C120 and others)    
+### 11:15 - 11:30 Choose Break-out Sessions and Break (C120 and others)    
 Vote, assign rooms, break and move to breakout rooms 
     
-### 11:15 - 12:15 Break-out working group time- Block 1a (various rooms)     
+### 11:30 - 12:30 Break-out working group time- Block 1a (various rooms)     
 
 
-### 12:15 - 1:15 Lunch (C120)*
+### 12:30 - 1:30 Lunch (C120)*
 Lunch with visions and meta-topics: How we’re going to write an ecology paper with 
 172 co-authors.
  
 
-### 1:15 - 3:15 Break-out working group time- Block 1b (various rooms)
+### 1:30 - 3:15 Break-out working group time- Block 1b (various rooms)
 
 
 ### 3:15 - 3:30 Break (C120)
