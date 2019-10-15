@@ -20,6 +20,8 @@ https://docs.google.com/spreadsheets/d/1_BetxWHvLKY3_UQ233UAp6MHQbZt56t-Igdnvtqo
 Guidance for working group leaders and participants: 
 https://docs.google.com/document/d/1GriFmG9M8eIy9vVzSHzsqP8tPjGZ85326tKtOvWW_vI/edit?usp=sharing
 
+Link to manuscript with 172 co-authors: https://docs.google.com/document/d/1q1ZmUG8HjeGosrNCasfCFf6wVIAvJhMSvYZrldIqBxw/edit?usp=sharing
+
 We will use Poll Everywhere for polls during the Summit: https://www.polleverywhere.com; Join a presentation, username: **neonsummit2019**
 
 We will follow this code of conduct for the Summit: 
