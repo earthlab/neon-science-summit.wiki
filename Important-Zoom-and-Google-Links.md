@@ -29,3 +29,6 @@ https://qubeshub.org/community/groups/edsin/code_of_conduct
 
 NSF funding opportunities:
 https://drive.google.com/file/d/1kB1yffgGvXrRHA_s5T3MwGt5KCJmAah9/view?usp=sharing
+
+SEEC map:
+https://drive.google.com/file/d/16ChW_8QnGxP6JMqjSFTOlN0SeOvAfBZH/view?usp=sharing
