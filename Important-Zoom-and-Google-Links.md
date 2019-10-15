@@ -11,8 +11,8 @@ Here are the breakout zoom links for different rooms:
 * Earth Lab lounge (S348) - https://cuboulder.zoom.us/j/796093446
 
 
-Sign up for lightning talks: 
-https://docs.google.com/spreadsheets/d/1CuByp-WpiW3ol5BlZ5WaR3dTwfsvPkgJ6co4j-0J_ww/edit?usp=sharing
+
+Google drive folder for participants: https://drive.google.com/drive/folders/1TPEyEp1F1TMoWhdmcB8raHGnIMFzq_1k?usp=sharing
 
 Break-out working group ideas:
 https://docs.google.com/spreadsheets/d/1_BetxWHvLKY3_UQ233UAp6MHQbZt56t-IgdnvtqoBrU/edit?usp=sharing
