@@ -34,4 +34,4 @@ SEEC map:
 https://drive.google.com/file/d/16ChW_8QnGxP6JMqjSFTOlN0SeOvAfBZH/view?usp=sharing
 
 Sign up for postdoc and grad student email list:
-https://forms.gle/zREeHsjkAYsVF6aq9
+https://forms.gle/8J7mnEFLj6oUoTfo6
