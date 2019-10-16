@@ -22,6 +22,9 @@ https://docs.google.com/document/d/1GriFmG9M8eIy9vVzSHzsqP8tPjGZ85326tKtOvWW_vI/
 
 Link to manuscript with 172 co-authors: https://docs.google.com/document/d/1q1ZmUG8HjeGosrNCasfCFf6wVIAvJhMSvYZrldIqBxw/edit?usp=sharing
 
+Folder for community announcements (you can put a slide in here if you have an announcement): 
+https://drive.google.com/drive/folders/1DrvdydLlkesABJ5piAeL1u2wrMW_ZB9g?usp=sharing
+
 We will use Poll Everywhere for polls during the Summit: https://www.polleverywhere.com; Join a presentation, username: **neonsummit2019**
 
 We will follow this code of conduct for the Summit: 
